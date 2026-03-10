@@ -84,7 +84,7 @@ const Planner = () => {
 
   const handleGenerateReport = async () => {
     setIsGenerating(true);
-    
+
     // Simulate a complex "AI Processing" duration
     await new Promise(resolve => setTimeout(resolve, 3500));
 
@@ -267,8 +267,8 @@ const Planner = () => {
                     whileHover={{ y: -3, scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}
                     className={`p-4 rounded-xl border-2 cursor-pointer text-left transition-all ${active
-                        ? 'border-accent bg-accent/10 text-accent font-bold shadow-sm shadow-accent/20'
-                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:border-accent/40'
+                      ? 'border-accent bg-accent/10 text-accent font-bold shadow-sm shadow-accent/20'
+                      : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:border-accent/40'
                       }`}
                   >
                     <span className="block text-xs uppercase tracking-wide opacity-70 mb-1">
@@ -294,16 +294,15 @@ const Planner = () => {
                       whileHover={{ scale: 1.05, y: -2 }}
                       whileTap={{ scale: 0.95 }}
                       onClick={() => setFormData({ ...formData, floors: num })}
-                      className={`relative size-16 md:size-20 rounded-2xl flex flex-col items-center justify-center transition-all border-2 ${
-                        active 
-                        ? 'border-accent bg-accent text-white shadow-lg shadow-accent/30' 
-                        : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-400 hover:border-slate-300'
-                      }`}
+                      className={`relative size-16 md:size-20 rounded-2xl flex flex-col items-center justify-center transition-all border-2 ${active
+                          ? 'border-accent bg-accent text-white shadow-lg shadow-accent/30'
+                          : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-400 hover:border-slate-300'
+                        }`}
                     >
                       <span className="text-lg md:text-xl font-black">{num}</span>
                       <span className="text-[10px] uppercase font-bold tracking-tight opacity-70">Floor{num > 1 ? 's' : ''}</span>
                       {active && (
-                        <motion.div 
+                        <motion.div
                           layoutId="floor-glow"
                           className="absolute -inset-1 bg-accent/20 blur-md rounded-2xl -z-10"
                         />
@@ -313,8 +312,8 @@ const Planner = () => {
                 })}
                 <div className="flex items-center gap-3 px-6 h-16 md:h-20 rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-800 text-slate-400">
                   <span className="text-xs font-bold uppercase tracking-widest whitespace-nowrap">High Rise?</span>
-                  <input 
-                    type="number" 
+                  <input
+                    type="number"
                     min="7"
                     placeholder="7+"
                     onChange={(e) => setFormData({ ...formData, floors: Number(e.target.value) })}
@@ -417,7 +416,7 @@ const Planner = () => {
 
               <div className="bg-white dark:bg-slate-900 p-8 rounded-[2rem] border border-slate-200 dark:border-slate-800 shadow-xl relative overflow-hidden group">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-accent/5 blur-[50px] rounded-full group-hover:bg-accent/10 transition-colors"></div>
-                
+
                 <div className="relative z-10">
                   <div className="flex items-center gap-3 mb-8">
                     <div className="size-10 bg-accent/10 text-accent rounded-xl flex items-center justify-center">
@@ -433,7 +432,7 @@ const Planner = () => {
                     <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
                       <p className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">Context Analysis</p>
                       <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed font-medium">
-                        Based on your <span className="text-primary dark:text-white font-bold">{formData.landSize.toLocaleString()} sq ft</span> footprint and 
+                        Based on your <span className="text-primary dark:text-white font-bold">{formData.landSize.toLocaleString()} sq ft</span> footprint and
                         <span className="text-primary dark:text-white font-bold"> {formData.floors} floors</span>, our models suggest:
                       </p>
                     </div>
@@ -444,7 +443,7 @@ const Planner = () => {
                         { icon: 'open_in_full', text: "Open-plan flow between social and service zones." },
                         { icon: 'laptop_mac', text: `Optimize ${formData.floors > 1 ? 'upper floor' : 'quiet zone'} for remote work.` }
                       ].map((item, i) => (
-                        <motion.div 
+                        <motion.div
                           key={i}
                           initial={{ opacity: 0, x: 10 }}
                           animate={{ opacity: 1, x: 0 }}
@@ -505,8 +504,8 @@ const Planner = () => {
                       setFormData({ ...formData, materials: mat.type });
                     }}
                     className={`text-left p-6 rounded-2xl border-2 cursor-pointer transition-all ${active
-                        ? 'border-accent bg-accent/5 text-primary dark:text-white shadow-md shadow-accent/20'
-                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:border-slate-400'
+                      ? 'border-accent bg-accent/5 text-primary dark:text-white shadow-md shadow-accent/20'
+                      : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:border-slate-400'
                       }`}
                   >
                     <span className={`material-symbols-outlined mb-4 text-3xl ${active ? 'text-accent' : ''}`}>{mat.icon}</span>
@@ -520,16 +519,16 @@ const Planner = () => {
         );
       case 5:
         return (
-          <motion.div 
-            initial={{ opacity: 0, y: 24 }} 
-            animate={{ opacity: 1, y: 0 }} 
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -24 }}
           >
             {isGenerating ? (
               <div className="flex flex-col items-center justify-center py-20 text-center">
                 <div className="relative mb-10">
                   <div className="size-32 rounded-full border-4 border-slate-200 dark:border-slate-800 animate-pulse"></div>
-                  <motion.div 
+                  <motion.div
                     animate={{ rotate: 360 }}
                     transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
                     className="absolute inset-0 border-4 border-t-accent border-r-transparent border-b-transparent border-l-transparent rounded-full"
@@ -540,7 +539,7 @@ const Planner = () => {
                 </div>
                 <h3 className="text-2xl font-black text-primary dark:text-white mb-2">Buildora AI is working...</h3>
                 <div className="flex flex-col gap-2">
-                  <motion.p 
+                  <motion.p
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     className="text-slate-500 animate-pulse"
@@ -548,7 +547,7 @@ const Planner = () => {
                     Processing topographical data...
                   </motion.p>
                   <div className="w-64 h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full mx-auto overflow-hidden">
-                    <motion.div 
+                    <motion.div
                       initial={{ width: 0 }}
                       animate={{ width: "100%" }}
                       transition={{ duration: 3.5 }}
@@ -560,9 +559,9 @@ const Planner = () => {
             ) : reportGenerated ? (
               <div className="space-y-8 pb-12">
                 <div className="text-center mb-12">
-                   <motion.div 
-                    initial={{ scale: 0 }} 
-                    animate={{ scale: 1 }} 
+                  <motion.div
+                    initial={{ scale: 0 }}
+                    animate={{ scale: 1 }}
                     className="size-20 bg-green-500 text-white rounded-full flex items-center justify-center mx-auto mb-6 shadow-xl shadow-green-500/20"
                   >
                     <span className="material-symbols-outlined text-4xl">check_circle</span>
@@ -580,7 +579,7 @@ const Planner = () => {
                     { label: 'Efficiency Score', val: `${estimate?.efficiencyScore}%`, icon: 'bolt', color: 'text-amber-500', bg: 'bg-amber-500/10' },
                     { label: 'Sustainability', val: 'A+', icon: 'eco', color: 'text-green-500', bg: 'bg-green-500/10' },
                   ].map((stat, i) => (
-                    <motion.div 
+                    <motion.div
                       key={i}
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
@@ -597,14 +596,14 @@ const Planner = () => {
                 </div>
 
                 <div className="grid lg:grid-cols-12 gap-8 mt-12">
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
                     className="lg:col-span-7 bg-white dark:bg-slate-900 rounded-[2rem] border border-slate-200 dark:border-slate-800 p-8"
                   >
                     <h3 className="text-xl font-black text-primary dark:text-white mb-6 flex items-center gap-2">
-                       <span className="material-symbols-outlined text-accent text-2xl">monitoring</span>
-                       Cost Distribution Breakdown
+                      <span className="material-symbols-outlined text-accent text-2xl">monitoring</span>
+                      Cost Distribution Breakdown
                     </h3>
                     <div className="space-y-6">
                       {estimate?.breakdown?.map((item, i) => (
@@ -617,7 +616,7 @@ const Planner = () => {
                             <span className="text-xs font-black text-accent">{item.value}%</span>
                           </div>
                           <div className="h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                            <motion.div 
+                            <motion.div
                               initial={{ width: 0 }}
                               animate={{ width: `${item.value}%` }}
                               transition={{ duration: 1, delay: i * 0.1 }}
@@ -629,7 +628,7 @@ const Planner = () => {
                     </div>
                   </motion.div>
 
-                  <motion.div 
+                  <motion.div
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
                     className="lg:col-span-5 space-y-6"
@@ -642,7 +641,7 @@ const Planner = () => {
                       </h3>
                       <ul className="space-y-4">
                         {estimate?.recommendations?.map((rec, i) => (
-                          <motion.li 
+                          <motion.li
                             key={i}
                             initial={{ opacity: 0, y: 10 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -659,13 +658,13 @@ const Planner = () => {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center pt-10">
-                  <button 
-                    onClick={() => { setCurrentStep(1); setReportGenerated(false); }} 
+                  <button
+                    onClick={() => { setCurrentStep(1); setReportGenerated(false); }}
                     className="px-10 py-5 rounded-2xl border border-slate-200 dark:border-slate-700 font-black hover:bg-slate-50 dark:hover:bg-slate-800 transition-all text-primary dark:text-white"
                   >
                     Discard & Start New Plan
                   </button>
-                   <button 
+                  <button
                     disabled
                     className="px-10 py-5 rounded-2xl bg-primary text-white font-black hover:scale-[1.02] active:scale-95 transition-all shadow-xl shadow-primary/20 flex items-center justify-center gap-3 opacity-60 cursor-not-allowed"
                   >
@@ -678,7 +677,7 @@ const Planner = () => {
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(249,115,22,0.15),transparent_70%)] opacity-50"></div>
                 <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
                   <div className="max-w-xl text-center lg:text-left">
-                    <motion.span 
+                    <motion.span
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent text-white text-[10px] font-black uppercase tracking-[0.2em] mb-6"
@@ -689,10 +688,10 @@ const Planner = () => {
                       Unlock Your <span className="text-accent underline decoration-slate-800 underline-offset-8">Neural</span> Blueprint
                     </h3>
                     <p className="text-slate-400 text-base sm:text-lg lg:text-xl leading-relaxed max-w-lg mx-auto lg:mx-0">
-                      Our AI engine is ready to simulate local material costs, specialized transit routes, and carbon efficiency for <span className="text-white font-bold">{formData.location || 'your property'}</span>. 
+                      Our AI engine is ready to simulate local material costs, specialized transit routes, and carbon efficiency for <span className="text-white font-bold">{formData.location || 'your property'}</span>.
                     </p>
                   </div>
-                  
+
                   <div className="flex flex-col gap-6 w-full max-w-sm">
                     <div className="grid grid-cols-2 gap-4">
                       <div className="p-5 bg-white/5 rounded-3xl border border-white/10 backdrop-blur-md">
@@ -704,7 +703,7 @@ const Planner = () => {
                         <p className="text-2xl font-black">94%</p>
                       </div>
                     </div>
-                    
+
                     <motion.button
                       whileHover={{ scale: 1.02 }}
                       whileTap={{ scale: 0.98 }}
@@ -803,8 +802,8 @@ const Planner = () => {
                         if (isCompleted || isActive) setCurrentStep(step.id);
                       }}
                       className={`w-full flex items-center gap-3 text-left ${isCompleted || isActive
-                          ? 'text-slate-900 dark:text-white cursor-pointer'
-                          : 'text-slate-400 opacity-60 cursor-default'
+                        ? 'text-slate-900 dark:text-white cursor-pointer'
+                        : 'text-slate-400 opacity-60 cursor-default'
                         }`}
                     >
                       <div
@@ -872,8 +871,8 @@ const Planner = () => {
                     whileTap={{ scale: 0.97 }}
                     onClick={() => applyPreset(preset)}
                     className={`px-3 py-1.5 rounded-full text-[11px] border transition-colors ${selectedPreset === preset.id
-                        ? 'border-accent bg-accent/10 text-accent'
-                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-accent/40'
+                      ? 'border-accent bg-accent/10 text-accent'
+                      : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-accent/40'
                       }`}
                   >
                     {preset.label}
@@ -911,8 +910,8 @@ const Planner = () => {
           <section className="lg:col-span-9">
             <div
               className={`relative rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm glass overflow-hidden ${currentStep === 5 && !reportGenerated
-                  ? 'border-transparent bg-transparent !shadow-none glass-none'
-                  : 'bg-white dark:bg-primary/40 p-8'
+                ? 'border-transparent bg-transparent !shadow-none glass-none'
+                : 'bg-white dark:bg-primary/40 p-8'
                 }`}
             >
               {currentStep !== 5 && (
@@ -927,8 +926,8 @@ const Planner = () => {
                       <div
                         key={i}
                         className={`h-1 w-6 rounded-full ${i <= currentStep
-                            ? 'bg-accent'
-                            : 'bg-slate-200 dark:bg-slate-700'
+                          ? 'bg-accent'
+                          : 'bg-slate-200 dark:bg-slate-700'
                           }`}
                       />
                     ))}

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { toast } from 'react-hot-toast';
+import sampleProjects from '../data/projects.json';
 
 const ProjectDetail = () => {
   const { id } = useParams();
@@ -9,6 +10,19 @@ const ProjectDetail = () => {
 
   useEffect(() => {
     const fetchProject = async () => {
+      // Check if it's a sample project
+      const sample = sampleProjects.find(p => p._id === id);
+      if (sample) {
+        setProject({
+          ...sample,
+          description: "This is a masterpiece project planned with Buildora AI, focusing on sustainable architecture and modern aesthetics.",
+          cost: 1500000,
+          timeline: "12 Months"
+        });
+        setLoading(false);
+        return;
+      }
+
       try {
         const res = await fetch(
           `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'}/api/projects/${id}`

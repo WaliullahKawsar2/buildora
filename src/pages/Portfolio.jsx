@@ -1,32 +1,18 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { toast } from 'react-hot-toast';
+import sampleProjects from '../data/projects.json';
 
 const Portfolio = () => {
-  const [projects, setProjects] = useState([]);
+  const [projects, setProjects] = useState(sampleProjects);
   const [activeFilter, setActiveFilter] = useState('All');
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
 
+  // No need to fetch from backend for sample data
   useEffect(() => {
-    const fetchProjects = async () => {
-      try {
-        const res = await fetch(
-          `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'}/api/projects`
-        );
-        if (!res.ok) {
-          throw new Error('Failed to load projects');
-        }
-        const data = await res.json();
-        setProjects(data);
-      } catch (error) {
-        console.error(error);
-        toast.error(error.message);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchProjects();
+    // Keep setProjects in case we want to add dynamic logic later, 
+    // but for now we use imported sampleProjects
+    setProjects(sampleProjects);
+    setLoading(false);
   }, []);
 
   const filters = ['All', 'Commercial', 'Residential', 'Public', 'Education'];
