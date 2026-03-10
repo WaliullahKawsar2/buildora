@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, Bolt, Building, Construction, LayoutPanelTop, FileCheck2, ArrowUpRight } from 'lucide-react';
+import sampleProjects from '../data/projects.json';
 
 const Home = () => {
   return (
@@ -10,7 +11,7 @@ const Home = () => {
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(45%_45%_at_50%_50%,rgba(249,115,22,0.05)_0%,rgba(255,255,255,0)_100%)]"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="lg:grid lg:grid-cols-12 lg:gap-12 items-center">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
@@ -35,7 +36,7 @@ const Home = () => {
                 </Link>
               </div>
             </motion.div>
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.7, delay: 0.2 }}
@@ -142,30 +143,28 @@ const Home = () => {
             </Link>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="group cursor-pointer">
-              <div className="relative overflow-hidden rounded-2xl mb-4">
-                <img alt="Urban Office Tower" className="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMLU0D2RbERj2-9dftjWUwcpIVgMQjE7HxA9F6dQ-nM_Q_NwPCYQPW09WHDcwW62Y7DC4xFv0746iQheDbmgKLwQKCilU8C_Xv3jgqVkpRc5cQ9-IoNF1GJgwBeT8vETSXIvmgCvyGpbdZ9uxKuPiT8QXHtq_WWZ5ij0hdN9tW3gQZIfIXwVOztbgYczrThHwyP9FI3G-gKjg-qJ2_TQyIGtf3z7jty7iwZ4mdCrM6uo3oa6soqMY7HSN8CR3qw_j-ZbRHGSHSGNk" />
-                <div className="absolute top-4 right-4 bg-primary/80 backdrop-blur px-3 py-1 text-xs text-white rounded-full font-bold">Commercial</div>
-              </div>
-              <h5 className="text-xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">Skyline Hub</h5>
-              <p className="text-slate-500 text-sm">Downtown Metropolis, NY</p>
-            </div>
-            <div className="group cursor-pointer">
-              <div className="relative overflow-hidden rounded-2xl mb-4">
-                <img alt="Modern Villa" className="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFZtwo7p--Vmwjmp4eoTCbv4MWoYV_g18L8ausNV-wDfgC8GJDTU-IeEzFIxqvMmStSfUhF56IbV5jf_HhcdSXToFfF5D5YwX5z6xbCvK6L8SEwYDMGiqcWYImaCRj31mCNnGNzXXrK7OKtv7-PHsPWqhxlX6Stswf_DE0nQlnVQqeO66d3XKkDjdUKVTaQHE5sTCkHcjFGhpthlNzNqw7MicVaTr5VhqTIQ3Pqtm0I5y2hFyb7m7a5TfHyXB9BDIKuZby80wVxvE" />
-                <div className="absolute top-4 right-4 bg-primary/80 backdrop-blur px-3 py-1 text-xs text-white rounded-full font-bold">Residential</div>
-              </div>
-              <h5 className="text-xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">The Cliffside Villa</h5>
-              <p className="text-slate-500 text-sm">Malibu Coast, CA</p>
-            </div>
-            <div className="group cursor-pointer">
-              <div className="relative overflow-hidden rounded-2xl mb-4">
-                <img alt="Public Space" className="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-11QJkz2X8_5hZlHXYVU2Wv5p7WzZ64v9dg03wqD8jalq-aKAY5UY8UZaw1z_Y6qwObCEbjM1MQAh_PiKRkdHAiOGzkcOpIuAo10cC_Ex9JHUXCkjvPps6Fk9jvIAg0y7nsil0Pd_nc91g6faZsGleKhxut_2YQsSE7lR9y2hBmkXz_cD7B22UFm1uHVjN7xwonbZiZF9VCT71EmeOQcpBWHtil0ftBt3fe6qZCZw4NCV9NbAT1UE5VJb1yjc45GANBgv4IQogb4" />
-                <div className="absolute top-4 right-4 bg-primary/80 backdrop-blur px-3 py-1 text-xs text-white rounded-full font-bold">Public</div>
-              </div>
-              <h5 className="text-xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">Eco-Cultural Pavilion</h5>
-              <p className="text-slate-500 text-sm">Austin, TX</p>
-            </div>
+            {sampleProjects.slice(0, 3).map((project) => (
+              <Link
+                key={project._id}
+                to={`/portfolio/${project._id}`}
+                className="group cursor-pointer block"
+              >
+                <div className="relative overflow-hidden rounded-2xl mb-4 bg-slate-200 dark:bg-slate-800">
+                  <img
+                    alt={project.title}
+                    className="w-full aspect-[4/3] object-cover group-hover:scale-110 transition-transform duration-500"
+                    src={project.images?.[0]?.url}
+                  />
+                  <div className="absolute top-4 right-4 bg-primary/80 backdrop-blur px-3 py-1 text-xs text-white rounded-full font-bold">
+                    {project.category}
+                  </div>
+                </div>
+                <h5 className="text-xl font-bold text-primary dark:text-white group-hover:text-accent transition-colors">
+                  {project.title}
+                </h5>
+                <p className="text-slate-500 text-sm">{project.location}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

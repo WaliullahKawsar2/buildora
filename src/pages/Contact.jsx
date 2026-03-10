@@ -77,7 +77,7 @@ const Contact = () => {
     <div className="py-24 bg-background-light dark:bg-background-dark min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="lg:grid lg:grid-cols-2 gap-16 items-start">
-          
+
           <div className="mb-12 lg:mb-0">
             <h1 className="text-4xl lg:text-5xl font-black text-primary dark:text-white mb-6">Let's Build Something Great</h1>
             <p className="text-lg text-slate-600 dark:text-slate-400 mb-8">
@@ -91,7 +91,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-primary dark:text-white">Headquarters</h4>
-                  <p className="text-slate-600 dark:text-slate-400">123 Innovation Drive,<br/>Tech District, Suite 400<br/>San Francisco, CA 94103</p>
+                  <p className="text-slate-600 dark:text-slate-400">Alhera Nagar Bera Pabna</p>
                 </div>
               </div>
 
@@ -101,7 +101,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-primary dark:text-white">Phone</h4>
-                  <p className="text-slate-600 dark:text-slate-400">+1 (800) BUILD-AI<br/>Mon-Fri 8am to 6pm PST</p>
+                  <p className="text-slate-600 dark:text-slate-400">+8801303950831<br />Available 24/7</p>
                 </div>
               </div>
 
@@ -111,7 +111,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-primary dark:text-white">Email</h4>
-                  <p className="text-slate-600 dark:text-slate-400">hello@buildora.com<br/>support@buildora.com</p>
+                  <p className="text-slate-600 dark:text-slate-400">hello@buildora.com<br />support@buildora.com</p>
                 </div>
               </div>
             </div>

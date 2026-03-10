@@ -25,7 +25,7 @@ const About = () => {
   return (
     <div className="py-24 bg-white dark:bg-background-dark min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Story Section */}
         <div className="text-center mb-24 max-w-3xl mx-auto">
           <h1 className="text-4xl lg:text-5xl font-black text-primary dark:text-white mb-6">Our Story</h1>
@@ -48,7 +48,7 @@ const About = () => {
               To become the global standard operating system for construction, where every project is delivered on time, under budget, and built sustainably with zero waste.
             </p>
           </div>
-          
+
           <div className="bg-background-light dark:bg-slate-800/40 p-10 rounded-3xl border border-slate-200 dark:border-slate-700">
             <div className="w-14 h-14 bg-blue-500/10 text-blue-500 rounded-xl flex items-center justify-center mb-6">
               <span className="material-symbols-outlined text-3xl">lightbulb</span>
@@ -70,9 +70,9 @@ const About = () => {
           {team.map((member, idx) => (
             <div key={idx} className="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-sm group hover:shadow-xl transition-shadow">
               <div className="h-64 overflow-hidden bg-slate-200 dark:bg-slate-800">
-                <img 
-                  src={member.img} 
-                  alt={member.name} 
+                <img
+                  src={member.img}
+                  alt={member.name}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
               </div>

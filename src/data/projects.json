@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "sample-1",
+    "title": "Skyline Modern Loft",
+    "location": "New York, NY",
+    "category": "Residential",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuBhpTSLw4D5dLOaa-n6sLw_23kJ9MkLF7hIR6_cRAcplJ8XVtK7O6EOBlQHidssFe1PWiil4vD5bRyjv1yPzueHTMuXYnmWLOIv3QKz7y8DFD0a69J4gSgARxkwdsMf7ez60n2YRIeiMf3ZR92vbDD3OYuzxvLH4YKkfIM5971_REG7YIDGQeJWL7qSh5-Dq_QrfvN33fgHBrU6dXg2EneWZ5Qx9A3K97z-n4sYrfuF5DoCcRojcNJ5cYGcPmVY_Vi5u_TUKI7A_FA",
+        "alt": "Modern luxury glass villa architectural exterior"
+      }
+    ]
+  },
+  {
+    "_id": "sample-2",
+    "title": "Riverside Commercial Hub",
+    "location": "Chicago, IL",
+    "category": "Commercial",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuBq7CTM0tJwVqTLsHeM8iQ49VW0mCy2IWENFm5zdCaYZs7EvVgMM2PhbgaGguqB_MWpq-pUiZpUff8q0R6XlXnWm3BXUvW8INIqF_dryO8J7_9EwGV3ueCs2sECbEl1NBB_ui3E-ev16eVHljMBTrtoMOVQTbrypzY6bipZlb15-vB32VbGQPZzzPs00YsK843xz6C1jdTLAbUczwTgnFs-h_uYKrW7k0trEYJoTN78QapBHJkbaAj-jLhZ0SUHJ290ZgfazIdYOPg",
+        "alt": "Corporate high-rise glass building facade"
+      }
+    ]
+  },
+  {
+    "_id": "sample-3",
+    "title": "Eco-Friendly Villa",
+    "location": "Austin, TX",
+    "category": "Residential",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCuDPOWRkb-em8GtFv94Nt4ta3heHpxOUj0aBBKo6uOl7cDkA3q7JB2BIDx8LXdXnLUJF9-HuRI6IFgyC1ISx0Nx90ofHTnw5P_XcnKWw4O3tqkRAB3Zma1JLy0SYAduBf64oeeczwNOPCn5PbKWVAEnNHgUO6xWr0SQiCB22eWBSiD4PNu_9gDv8fgk7CfaGRrlkt4Csh91kL-xxVUbkv86YZ8KCIiU56LJCHY3VB5MKlT4Y9Sfwt0Jl68_RoeX2PAg36exABEUew",
+        "alt": "Sustainable contemporary wooden house structure"
+      }
+    ]
+  },
+  {
+    "_id": "sample-4",
+    "title": "Heritage Home Restoration",
+    "location": "Boston, MA",
+    "category": "Residential",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuDgz81OU0fJyRyE_uW_dSzsJTLZgnQEDkQ2ZzjQZKrocf6di2cP85uhJwIrGKjMoauom_z9LVcAcNUIJ0rAqtG45JKkuhpZKo-BwY8tE50UcQtIuzo83UWOPDm-ofXxMlsdXUDyDnbVR4mXagjHoAmmBrlpgbwlS3Cmpbx8zu9yMtfLlYWOJkOfHC9xH66YQL5YcegHiRoIqp75LmfbaYrusmCjToAMZFI9Pq47FvkiYp6xXUhxRvvkXAqkhIMy4QIkd0e0k3pAeNE",
+        "alt": "Restored heritage building interior workspace"
+      }
+    ]
+  },
+  {
+    "_id": "sample-5",
+    "title": "Urban Plaza Design",
+    "location": "Seattle, WA",
+    "category": "Public",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCsBnoORPcU9K-qpemAtCGYB_YzTJLvwh_Kff8kRH94bOUNqrI6PUnJnSmpFg5DEYaJCd7VAAiudaeo_DBciMcSju-eOVKKdPtku6pZI6f0ytL35NksUSy_Js4VlwrjLnSaXLaP_mps9zzz8fagxU69NdFXS1Hjy1J-UgZy61fU84Co-o-mm-TeGUcZoLHSwnYrn5v1jJ-CIr3s3axAlQX92FEdxFSw6IRUBhaGBThH6pDtfbcYHq86u8R4bbBdZr2myghmFhAbkCE",
+        "alt": "Public urban plaza and park design"
+      }
+    ]
+  },
+  {
+    "_id": "sample-6",
+    "title": "Coastal Retreat",
+    "location": "Malibu, CA",
+    "category": "Residential",
+    "images": [
+      {
+        "url": "https://lh3.googleusercontent.com/aida-public/AB6AXuCzg3CoAS0ew2Ofzs-x_bh5J4fk8jc5h9y5g2adns58KqgDP4YPSvgjT0LFXo5q5zlZ1cZOrt5YbxQdareKhpgdv5SXrDKH-l1XFU5vtD8gd4gq8g4psXk9x-amoUCNJ3k8D9nx2LZ1h6vt0Q-baa5DzRaxmIwX9x04jFZEKm70tGrBxX4-ep_EFHLLEOHF7wFIWPdlU6wfOp8YZfKcLeCbeZOjyMPcMTS3meGXJBo8IKAof0a61fe1qShn6AizRKo3_kldP9IMvkY",
+        "alt": "Minimalist coastal home near the ocean"
+      }
+    ]
+  }
+]

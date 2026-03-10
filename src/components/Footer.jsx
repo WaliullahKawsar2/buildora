@@ -23,7 +23,7 @@ const Footer = () => {
             </a>
           </div>
         </div>
-        
+
         <div>
           <h6 className="font-bold text-primary dark:text-white mb-6">Platform</h6>
           <ul className="space-y-4 text-sm text-slate-500">

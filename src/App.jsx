@@ -20,6 +20,8 @@ import AdminDashboard from './pages/admin/AdminDashboard';
 import ManageProjects from './pages/admin/ManageProjects';
 import ManageBlog from './pages/admin/ManageBlog';
 import Inquiries from './pages/admin/Inquiries';
+import Privacy from './pages/Privacy';
+
 
 function App() {
   return (
@@ -41,6 +43,8 @@ function App() {
             <Route path="calculator" element={<Calculator />} />
             <Route path="login" element={<Login />} />
             <Route path="signup" element={<Signup />} />
+            <Route path="privacy" element={<Privacy />} />
+
 
             {/* Example of a protected route: any feature that must require login */}
             <Route
